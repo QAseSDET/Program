@@ -1,0 +1,41 @@
+Day 1 (First Time Only) - You only do this once.
+
+git init
+git remote add origin <your-github-repository-url>
+git branch -M main
+git add .
+git commit -m "Initial commit"
+git push -u origin main
+
+
+Every Day After That - Suppose today you practiced Inheritance.
+git status
+
+Example output:
+modified: src/Inheritance/Bike.java
+new file: src/Inheritance/Vehicle.java
+
+Add your changes:- git add .
+or add only a specific file:- git add src/Inheritance/Bike.java
+Commit with a meaningful message:- 
+git commit -m "Added inheritance examples"
+git commit -m "Practiced Java collections"
+git commit -m "Solved string interview questions"
+
+Last:- git push
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
